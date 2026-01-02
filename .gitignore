@@ -1,0 +1,37 @@
+# =========================
+# Backend (Gradle / Java)
+# =========================
+backend/.gradle/
+backend/**/build/
+
+# IntelliJ / JetBrains
+backend/.idea/
+backend/**/*.iml
+
+# Logs
+backend/**/*.log
+
+
+# =========================
+# Frontend (generic)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+
+# =========================
+# App (adjust if needed)
+# =========================
+app/.gradle/
+app/**/build/
+
+
+# =========================
+# Editor / OS noise
+# =========================
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
